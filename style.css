@@ -7,7 +7,7 @@
     --ink: #171a18;
     --muted: #555d58;
     --accent: #00655e;
-    --accent-dark: #004e48;
+    --accent-dark: #003733;
     --accent-soft: #e1efeb;
     --card: rgba(255, 255, 255, 0.88);
     --line: rgba(23, 26, 24, 0.09);
@@ -112,7 +112,10 @@ strong { color: var(--accent-dark); }
     text-decoration: none;
     transition: transform .2s ease, background-color .2s ease;
 }
-.button-link:hover { transform: translateY(-2px); background: var(--accent-dark); }
+.button-link:hover { 
+    transform: translateY(-2px); 
+    background: var(--accent-dark); 
+}
 .button-link span { font-size: 1.15rem; }
 .section-heading { max-width: 620px; }
 .section-title { margin: .6rem 0 .45rem; font: 500 clamp(2.6rem, 5vw, 3.5rem)/1 "Crimson Pro", Georgia, serif; letter-spacing: -.02em; }
@@ -210,7 +213,7 @@ body::before { background: radial-gradient(ellipse at 88% 4%, rgba(134, 197, 152
 .intro strong { color: #c2ee9a; }
 .intro-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 1.2rem; }
 .button-link { margin-top: 1.65rem; color: #183b29; background: #c5ee9b; }
-.button-link:hover { color: #183b29; background: #d9f5bf; }
+.button-link:hover { color: #183b29; background: #edffdd; }
 .intro-visual { position: relative; width: min(100%, 360px); aspect-ratio: 1; justify-self: end; display: grid; place-items: center; }
 .visual-orbit { position: absolute; border: 1px solid rgba(194,238,154,.27); border-radius: 50%; transform: rotate(-28deg); }
 .orbit-one { width: 88%; height: 42%; }
